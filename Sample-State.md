@@ -58,7 +58,7 @@
                 views: 5,
                 category: "vlog",
                 tags: ["exciting", "hong kong"],
-                created_at: 'Wed Sept 7 2022 at 12:00 PM'
+                created_at: 'Wed Sept 7 2022 at 12:00 PM',
                 videoURL: "...",
                 thumbnailPicURL: "...",
                 uploaderId: 2,
