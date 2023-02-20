@@ -1,41 +1,44 @@
 # MVP List
 
-FaceNove is a social media application clone of Facebook. It permits users to view and create posts with family and friends.
+FaceCube is a video sharing platform application clone of YouTube. Users can upload and watch videos all over the world and become famous over night!
 
-## 1. Hosting on Heroku (0.5 Days)
-
-## 2. New account creation, login, and guest/demo login (1 Day)
+## 1. New account creation, login, and guest/demo login (2 Days)
 * Users can sign up, log in, log out
-* Users are restricted from creating, liking, posting or commenting unless logged in
-* Users that are restricted can use a demo login to try the site
+* Users are restricted from uploading videos unless they are logged in
 
-## 3. Profile (2 Days)
-* Users will have a personal profile which displays personal information and posts
+## 2. Hosting on Heroku (0.5 Days)
+
+## 3. User Channel Page (2 Days)
+* Users will have a personal channel page which displays user's information and videos
 * Users can update their information
-* Users can add a cover photo/profile picture
+* Users can add a banner photo/profile picture using AWS
 
-## 4. Posting, Commenting and Liking (3 Days)
-* Users can create new posts
-* Users can comment on posts and other comments
-* Users can edit or delete posts or comments
-* Users can like/unlike posts and comments
+## 4a. Videos CRUD (2 Days)
+* Users can upload and view videos
+* Users can edit or delete videos
+* Users can download the video
+* Users can attach a thumbnail image to the video
 
-## 5. Friending (2 Days)
-* Users have friends shown on page
-* Users can send and receive friend requests
-* Users can accept or reject friend requests
-* Users can unfriend someone
+## 4b. Video Play Bar (1 Day)
+* Users can play and pause the video
+* Users can fast forward, change quality, or skip to the next video
+* Users can go into full screen
+* Users can use hotkeys to influence the point of the video
+* Users can swap to the mini video player
 
-## 6. News Feed (1.5 Days)
-* Users will be directed to their news feed after logging in
-* Users can post and comment on news feed
-* Users can see other friends posts on news feed
+## 5. Comments & Likes (CRUD) (3 Days)
+* Users can comment on the video and other comments
+* Users can like videos and comments (Polymorphic Association)
+
+## 6. Playlists (CRUD) (2 days)
+* Users will be able to create a playlist and add videos to it
+* Users can view a library page with their history, watch later and liked videos and other playlists
 
 ## 7. Production README (0.5 Days)
 
 # Bonus
 
-## 8. Searching (or Index)
-## 9. Pictures/Photo Album
+## 8. Subscribe Button (CRD) (1 Day)
+## 9. Search (1 Day)
 ## 10. Notifications
-## 11. Messaging
+## 11. Mobile Application Flexibility
