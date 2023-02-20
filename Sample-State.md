@@ -130,39 +130,39 @@
 		created_at: 'Wed Jun 30 2021 at 11:30 AM',
 		userId: 1,
 		videoIds: [3]
-	    }
-	},
-    },
-    ui: {
-	videoPlayer: {
-            play: true,
-            playTime: '3:56',
-            playbackSpeed: 2,
-            maxScreen: true,
-            quality: 1080,
-            videoId: 2,
-            nextVideoId: 3,
-            prevVideoId: 1
+	        }
+	    },
         },
-        miniVideoPlayer: {
-            play: true,
-            playTime: '1:32',
-            playbackSpeed: 1,
-            maxScreen: false,
-            quality: 720,
-            videoId: 2,
-            nextVideoId: 3,
-            prevVideoId: 1
+        ui: {
+	    videoPlayer: {
+                play: true,
+                playTime: '3:56',
+                playbackSpeed: 2,
+                maxScreen: true,
+                quality: 1080,
+                videoId: 2,
+                nextVideoId: 3,
+                prevVideoId: 1
+            },
+            miniVideoPlayer: {
+                play: true,
+                playTime: '1:32',
+                playbackSpeed: 1,
+                maxScreen: false,
+                quality: 720,
+                videoId: 2,
+                nextVideoId: 3,
+                prevVideoId: 1
+            },
+	    loading: true/false,
+            modal: {
+                type: "create video"
+            }
         },
-	loading: true/false,
-        modal: {
-            type: "create video"
+        errors: {
+	    login: ["Invalid username or password"]
+        },
+        session: {
+	    currentUserId: 1
         }
-    },
-    errors: {
-	login: ["Invalid username or password"]
-    },
-    session: {
-	currentUserId: 1
     }
-}
