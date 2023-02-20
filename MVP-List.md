@@ -13,7 +13,7 @@ FaceCube is a video sharing platform application clone of YouTube. Users can upl
 * Users can update their information
 * Users can add a banner photo/profile picture using AWS
 
-## 4a. Videos CRUD (2 Days)
+## 4a. Videos (CRUD) (2 Days)
 * Users can upload and view videos
 * Users can edit or delete videos
 * Users can download the video
