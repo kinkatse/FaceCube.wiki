@@ -30,7 +30,7 @@
                 views: 20,
                 category: "informative",
                 tags: ["funny", "cool"],
-                created_at: 'Thur Jul 1 2021 at 12:00 PM'
+                created_at: 'Thur Jul 1 2021 at 12:00 PM',
                 videoURL: "...",
                 thumbnailPicURL: "...",
                 uploaderId: 1,
@@ -44,7 +44,7 @@
                 views: 1,000,000,
                 category: "how-to",
                 tags: ["funny", "best"],
-                created_at: 'Mon Feb 20 2023 at 12:00 PM'
+                created_at: 'Mon Feb 20 2023 at 12:00 PM',
                 videoURL: "...",
                 thumbnailPicURL: "...",
                 uploaderId: 1,
@@ -130,39 +130,39 @@
 		created_at: 'Wed Jun 30 2021 at 11:30 AM',
 		userId: 1,
 		videoIds: [3]
-	        }
-	    },
+	    }
+	},
+    },
+    ui: {
+	videoPlayer: {
+            play: true,
+            playTime: '3:56',
+            playbackSpeed: 2,
+            maxScreen: true,
+            quality: 1080,
+            videoId: 2,
+            nextVideoId: 3,
+            prevVideoId: 1
         },
-        ui: {
-	    videoPlayer: {
-                play: true,
-                playTime: '3:56',
-                playbackSpeed: 2,
-                maxScreen: true,
-                quality: 1080,
-                videoId: 2,
-                nextVideoId: 3,
-                prevVideoId: 1
-            },
-            miniVideoPlayer: {
-                play: true,
-                playTime: '1:32',
-                playbackSpeed: 1,
-                maxScreen: false,
-                quality: 720,
-                videoId: 2,
-                nextVideoId: 3,
-                prevVideoId: 1
-            },
-	    loading: true/false,
-            modal: {
-                type: "create video"
-            }
+        miniVideoPlayer: {
+            play: true,
+            playTime: '1:32',
+            playbackSpeed: 1,
+            maxScreen: false,
+            quality: 720,
+            videoId: 2,
+            nextVideoId: 3,
+            prevVideoId: 1
         },
-        errors: {
-	    login: ["Invalid username or password"]
-        },
-        session: {
-	    currentUserId: 1
+        loading: true/false,
+        modal: {
+            type: "create video"
         }
+    },
+    errors: {
+    login: ["Invalid username or password"]
+    },
+    session: {
+        currentUserId: 1
     }
+}
