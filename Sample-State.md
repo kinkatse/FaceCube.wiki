@@ -3,7 +3,7 @@
         users: {
             1: {
                 id: 1,
-		username: "Kinkatse",
+                username: "Kinkatse",
                 channelColor: "Green",
                 profilePicURL: "...",
                 bannerPicURL: "...",
@@ -13,7 +13,7 @@
             },
             2: {
                 id: 2,
-		username: "Carly",
+                username: "Carly",
                 channelColor: "Pink",
                 profilePicURL: "...",
                 bannerPicURL: "...",
@@ -24,8 +24,8 @@
         },
         videos: {
 	    1: {
-		id: 1,
-		title: "first video",
+                id: 1,
+                title: "first video",
                 description: "the first ever video",
                 views: 20,
                 category: "informative",
@@ -36,10 +36,10 @@
                 uploaderId: 1,
                 commentIds: [1, 2, 5, 8],
                 likeIds: [3, 7, 9]
-	    },
-	    2: {
-		id: 2,
-		title: "how to be ninja",
+            },
+            2: {
+                id: 2,
+                title: "how to be ninja",
                 description: "nigahiga copy",
                 views: 1,000,000,
                 category: "how-to",
@@ -50,10 +50,10 @@
                 uploaderId: 1,
                 commentIds: [3, 4, 6],
                 likeIds: [1, 2, 5]
-	    },
-	    3: {
-		id: 3,
-		title: "Hong Kong vlog",
+            },
+            3: {
+                id: 3,
+                title: "Hong Kong vlog",
                 description: "visiting Hong Kong",
                 views: 5,
                 category: "vlog",
@@ -64,77 +64,77 @@
                 uploaderId: 2,
                 commentIds: [7, 9],
                 likeIds: [4, 6]
-	    }
-	},
-    	comments: {
-	    1: {
-		id: 1,
-		body: "funny video",
+            }
+        },
+        comments: {
+            1: {
+                id: 1,
+                body: "funny video",
                 created_at: 'Thur Jul 1 2021 at 6:00 PM',
-		commenterId: 2,
-		videoId: 1,
-		likeIds: [11, 12, 13],
-		replyId: null
-	    },
-	    2: {
-		id: 2,
-		body: "thank you!",
+                commenterId: 2,
+                videoId: 1,
+                likeIds: [11, 12, 13],
+                replyId: null
+            },
+            2: {
+                id: 2,
+                body: "thank you!",
                 created_at: 'Fri Jul 2 2021 at 5:00 PM',
-		commenterId: 1,
-		videoId: 1,
-		likeIds: [],
-		replyId: 1
-	    },
-	    3: {
-		id: 3,
-		body: "first!",
+                commenterId: 1,
+                videoId: 1,
+                likeIds: [],
+                replyId: 1
+            },
+            3: {
+                id: 3,
+                body: "first!",
                 created_at: 'Wed Jun 30 2021 at 11:30 AM',
-		commenterId: 2,
-		videoId: 1,
-		likeIds: [15, 16],
-		replyId: null
-	    }
-	},
-	likes: {
-	    1: {
-		id: 1,
-		likerId: 2,
-		likeableType: "video",
-		likeableId: 2
-	    },
-	    15: {
-		id: 15,
-		likerId: 1,
-		likeableType: "comment",
-		likeableId: 3
-	    }
-	},
+                commenterId: 2,
+                videoId: 1,
+                likeIds: [15, 16],
+                replyId: null
+            }
+        },
+        likes: {
+            1: {
+                id: 1,
+                likerId: 2,
+                likeableType: "video",
+                likeableId: 2
+            },
+            15: {
+                id: 15,
+                likerId: 1,
+                likeableType: "comment",
+                likeableId: 3
+            }
+        },
         playlists: {
-	    1: {
-		id: 1,
-		name: "history",
-		created_at: 'Wed Jun 30 2021 at 11:30 AM',
-		userId: 1,
-		videoIds: [1, 3, 5]
-	    },
-	    2: {
-		id: 2,
-		name: "liked videos",
-		created_at: 'Wed Jun 30 2021 at 11:30 AM',
-		userId: 1,
-		videoIds: [2]
-	    },
-	    3: {
-		id: 3,
-		name: "places to visit",
-		created_at: 'Wed Jun 30 2021 at 11:30 AM',
-		userId: 1,
-		videoIds: [3]
-	    }
-	},
+            1: {
+                id: 1,
+                name: "history",
+                created_at: 'Wed Jun 30 2021 at 11:30 AM',
+                userId: 1,
+                videoIds: [1, 3, 5]
+            },
+            2: {
+                id: 2,
+                name: "liked videos",
+                created_at: 'Wed Jun 30 2021 at 11:30 AM',
+                userId: 1,
+                videoIds: [2]
+            },
+            3: {
+                id: 3,
+                name: "places to visit",
+                created_at: 'Wed Jun 30 2021 at 11:30 AM',
+                userId: 1,
+                videoIds: [3]
+            }
+        },
     },
     ui: {
-	videoPlayer: {
+        videoPlayer: {
             play: true,
             playTime: '3:56',
             playbackSpeed: 2,
@@ -160,7 +160,7 @@
         }
     },
     errors: {
-    login: ["Invalid username or password"]
+        login: ["Invalid username or password"]
     },
     session: {
         currentUserId: 1
