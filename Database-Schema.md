@@ -1,5 +1,7 @@
 # Postgres Database Schema
 
+## NOT UPDATED***
+
 ## `users`
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
