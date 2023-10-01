@@ -1,33 +1,51 @@
-## NOT UPDATED***
-
-* `Root`
-  * `App`
-    * `NavBar`
-    * `Main Component`
-    * `Modal`
-The following routes which are defined in App will render components in the NavBar.
+* `NavBar`
+  * `SideBar`
+    * `PlaylistIndex`
+      * `PlaylistItem`
+    * `SubscriptionIndex`
+  * `Logo`
+  * `Search`
+  * `ProfileButton`
+    * `VideoFormModal`
+  * `AuthModal`
+    * `LoginForm`
+    * `SignupForm`
+* `MiniVideoPlayer`
 * `/` - home page
-  * `Splash`
-  * `LoginForm` - Email / Password
-  * `SignupForm` - Create Account
-
-* `/feed` - After log in, user will see this page which displays newsfeed of posts, comments and any other information
-  * `PostForm`
-  * `PostIndex`
-    * `PostItem`
-      * `CommentIndex`
-        * `CommentItem`
-
-* `/users/:userId` - This will display the information of users's posts, comments, friends, photos, and all relevant information
-  * `ProfileHeader`
-    * `CoverPicture`
-    * `ProfilePicture`
-  * `ProfileBio`
-    * `ProfileInfo`
-    * `Photos` (Bonus)
-    * `Friends`
-  * `PostForm`
-  * `PostIndex`
-    * `PostItem`
-      * `CommentIndex`
-        * `CommentItem`
+  * `Categories`
+  * `VideoIndex`
+    * `VideoItem`
+* `/video/:videoId` - Video Show Page
+  * `VideoShow`
+    * `VideoPlayer`
+    * `ChannelInfo`
+    * `Like`
+    * `PlaylistButton`
+      * `NewPlaylistForm`
+      * `SavePlaylistForm`
+    * `CommentForm`
+    * `CommentIndex`
+      * `CommentItem`
+  * `VideoIndex`
+    * `VideoItem`
+* `/channel/:channelId` - Channel Show Page
+  * `VideoIndex`
+    * `VideoItem`
+  * `PlaylistIndex`
+    * `PlaylistItem`
+  * `About`
+* `/search` - Search Page
+  * `UsersIndex`
+    * `UsersItem`
+  * `VideoIndex`
+    * `VideoItem`
+* `/studio` - Youtube Studio Page
+  * `Dashboard`
+    * `VideoIndex`
+      * `VideoItem`
+    * `PlaylistIndex`
+      * `PlaylistItem`
+    * `CommentIndex`
+      * `CommentItem`
+    * `SubscriptionIndex`
+      * `SubscriptionItem`
