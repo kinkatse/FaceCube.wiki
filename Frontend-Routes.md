@@ -41,6 +41,7 @@
     * `VideoItem`
 * `/studio` - Youtube Studio Page
   * `Dashboard`
+    * `UpdateUserForm`
     * `VideoIndex`
       * `VideoItem`
     * `PlaylistIndex`
