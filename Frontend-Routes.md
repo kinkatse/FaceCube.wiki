@@ -10,11 +10,14 @@
   * `AuthModal`
     * `LoginForm`
     * `SignupForm`
+
 * `MiniVideoPlayer`
+
 * `/` - home page
   * `Categories`
   * `VideoIndex`
     * `VideoItem`
+
 * `/video/:videoId` - Video Show Page
   * `VideoShow`
     * `VideoPlayer`
@@ -28,17 +31,20 @@
       * `CommentItem`
   * `VideoIndex`
     * `VideoItem`
+
 * `/channel/:channelId` - Channel Show Page
   * `VideoIndex`
     * `VideoItem`
   * `PlaylistIndex`
     * `PlaylistItem`
   * `About`
+
 * `/search` - Search Page
   * `UsersIndex`
     * `UsersItem`
   * `VideoIndex`
     * `VideoItem`
+
 * `/studio` - Youtube Studio Page
   * `Dashboard`
     * `UpdateUserForm`
