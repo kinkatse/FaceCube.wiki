@@ -1,61 +1,62 @@
 # Postgres Database Schema
 
-## NOT UPDATED***
-
 ## `users`
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| firstName       | string    | not null                  |
-| lastName        | string    | not null                  |
+| firstname       | string    | not null                  |
+| lastname        | string    | not null                  |
 | email           | string    | not null, indexed, unique |
 | session_token   | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | bio             | text      |                           |
-| birthdate       | date      | not null                  |
-| gender          | string    |                           |
-| education       | string    |                           |
-| hometown        | string    |                           |
-| work            | string    |                           |
-| relationship    | string    |                           |
-| website         | string    |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many :videos
+* has_many :comments
 
-## `posts`
+## `videos`
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| post        | text      | not null              |
-| userId      | integer   | not null, foreign_key |
-| wallId      | integer   | not null, foreign_key |
+| author_id   | integer   | not null, foreign_key |
+| title       | string    | not null              |
+| description | text      | not null, foreign_key |
+| views       | integer   | not null, foreign_key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* userId references users
-* wallId references users
-* index on userId
-* index on wallId
+* author_id references users
+* index on author_id
+* belongs_to :author
+* has_many :comments
+* has_one_attached :thumbnail
+* has_one_attached :video
 
 ## `comments`
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
-| comment           | text      | not null              |
-| userId            | integer   | not null, foreign_key |
-| postId            | integer   | not null, foreign_key |
+| user_id           | integer   | not null, foreign_key |
+| video_id          | integer   | not null, foreign_key |
+| parent_comment_id | integer   | not null, foreign_key |
+| body              | text      | not null              |
 | parentCommentId   | integer   | foreign_key           |
 | created_at        | datetime  | not null              |
 | updated_at        | datetime  | not null              |
 
-* userId references users
-* postId references posts
-* parentCommentId references comments
+* user_id references users
+* video_id references videos
+* parent_comment_id references comments
+* belongs_to :user
+* belongs_to :video
 
-## `friend_requests`
+## NOT UPDATED***
+
+## `subscriptions`
 | column_name  | data_type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
@@ -69,7 +70,7 @@
 * requesterId references users
 * requestedId references users
 
-## `friendships`
+## `playlists`
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
