@@ -2,7 +2,7 @@
 * `GET /` `StaticPagesController#root`
 # API Endpoints
 ## `users`
-* `GET /api/users/:id` - render a specific user
+* `GET /api/users/:id` - render a specific user which is usually for channel or studio page, both requires grabbing associated videos data
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - edit a user's information
 ## `session`
