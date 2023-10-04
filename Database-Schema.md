@@ -26,6 +26,8 @@
 | title       | string    | not null              |
 | description | text      |                       |
 | views       | integer   | not null              |
+| category    | string    | not null              |
+| tags        | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -35,6 +37,7 @@
 * has_many :comments
 * has_one_attached :thumbnail
 * has_one_attached :video
+* tags is array: true
 
 ## `comments`
 | column_name       | data_type | details               |
