@@ -3,23 +3,23 @@
 # API Endpoints
 ## `users`
 * `GET /api/users` - this is for searching for other users
-* `GET /api/users/:user_id` - this is for searching for a specific user
+* `GET /api/users/:id` - this is for searching for a specific user
 * `POST /api/users` - this is for signing up
-* `PATCH /api/users/:user_id` - this is for editing a user's information
+* `PATCH /api/users/:id` - this is for editing a user's information
 ## `session`
 * `POST /api/session` - this is for logging in
 * `DELETE /api/session` - this is for logging out
 ## `videos`
 * `GET /api/videos` - this is for seeing videos
-* `GET /api/videos/:video_id` - this is for showing the page of a single video
+* `GET /api/videos/:id` - this is for showing the page of a single video
 * `POST /api/videos` - this is for making a video
-* `PATCH /api/videos/:video_id` - this is for editing a video
-* `DELETE /api/videos/:video_id` - this is for deleting a video
+* `PATCH /api/videos/:id` - this is for editing a video
+* `DELETE /api/videos/:id` - this is for deleting a video
 ## `comments`
 * `GET /api/comments` - this is for seeing all comments of the post
 * `POST /api/comments` - this is for making a comment
-* `PATCH /api/comments/:comment_id` - this is for editing a comment
-* `DELETE /api/comments/:comment_id` - this is for deleting a comment
+* `PATCH /api/comments/:id` - this is for editing a comment
+* `DELETE /api/comments/:id` - this is for deleting a comment
 
 ## NOT UPDATED***
 
