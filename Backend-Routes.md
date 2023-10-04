@@ -2,32 +2,32 @@
 * `GET /` `StaticPagesController#root`
 # API Endpoints
 ## `users`
-* `GET /api/users` - this is for searching for other users
-* `GET /api/users/:id` - this is for searching for a specific user
-* `POST /api/users` - this is for signing up
-* `PATCH /api/users/:id` - this is for editing a user's information
+* `GET /api/users/:id` - render a specific user
+* `POST /api/users` - sign up
+* `PATCH /api/users/:id` - edit a user's information
 ## `session`
-* `POST /api/session` - this is for logging in
-* `DELETE /api/session` - this is for logging out
+* `GET /api/session` - restore session
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
 ## `videos`
-* `GET /api/videos` - this is for seeing videos
-* `GET /api/videos/:id` - this is for showing the page of a single video
-* `POST /api/videos` - this is for making a video
-* `PATCH /api/videos/:id` - this is for editing a video
-* `DELETE /api/videos/:id` - this is for deleting a video
+* `GET /api/videos` - videos index
+* `GET /api/videos/:id` - show page for single video & grab all associated comments & likes
+* `POST /api/videos` - create a video
+* `PATCH /api/videos/:id` - update a video
+* `DELETE /api/videos/:id` - delete a video
 ## `comments`
-* `GET /api/comments` - this is for seeing all comments of the post
-* `POST /api/comments` - this is for making a comment
-* `PATCH /api/comments/:id` - this is for editing a comment
-* `DELETE /api/comments/:id` - this is for deleting a comment
+* `POST /api/comments` - create a comment
+* `PATCH /api/comments/:id` - update a comment
+* `DELETE /api/comments/:id` - delete a comment
 
 ## NOT UPDATED***
 
-## `friendships`
+## `search`
+## `subscriptions`
 * `GET /api/friends` - this is for seeing all of user's friends
 * `POST /api/friends/:frienderId` - this is for creating a new friendship
 * `DELETE /api/requests/:frienderId` - this is for deleting a friendship
-## `friend_requests`
+## `playlists`
 * `POST /api/requests` - this is for sending all friend requests
 * `POST /api/requests/:requesterId` - this is for sending a single friend request
 * `PATCH /api/requests/:requesterId` - this is for accepting a friend request
