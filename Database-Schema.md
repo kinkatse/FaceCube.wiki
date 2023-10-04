@@ -27,7 +27,8 @@
 | description | text      |                       |
 | views       | integer   | not null              |
 | category    | string    | not null              |
-| tags        | text      | not null              |
+| tags (BONUS)| text      |                       |
+| visibility (BONUS)| string      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
