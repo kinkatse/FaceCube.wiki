@@ -24,8 +24,8 @@
 | id          | integer   | not null, primary key |
 | author_id   | integer   | not null, foreign_key |
 | title       | string    | not null              |
-| description | text      | not null, foreign_key |
-| views       | integer   | not null, foreign_key |
+| description | text      | not null              |
+| views       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -44,7 +44,6 @@
 | video_id          | integer   | not null, foreign_key |
 | parent_comment_id | integer   | not null, foreign_key |
 | body              | text      | not null              |
-| parentCommentId   | integer   | foreign_key           |
 | created_at        | datetime  | not null              |
 | updated_at        | datetime  | not null              |
 
