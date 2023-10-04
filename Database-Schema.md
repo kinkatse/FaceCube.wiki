@@ -34,6 +34,8 @@
 
 * user_id references users
 * index on user_id
+* index on category
+* index on tags
 * belongs_to :author
 * has_many :comments
 * has_one_attached :thumbnail
