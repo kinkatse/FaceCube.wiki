@@ -22,15 +22,15 @@
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| author_id   | integer   | not null, foreign_key |
+| user_id     | integer   | not null, foreign_key |
 | title       | string    | not null              |
 | description | text      |                       |
 | views       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-* author_id references users
-* index on author_id
+* user_id references users
+* index on user_id
 * belongs_to :author
 * has_many :comments
 * has_one_attached :thumbnail
